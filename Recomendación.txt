@@ -1,0 +1,4 @@
+Hacer que se reconozcan los dispositivos que están en la red. A través de protocolos como LLDP y CDP.
+Definir cuales están en activo y cuales no.
+
+

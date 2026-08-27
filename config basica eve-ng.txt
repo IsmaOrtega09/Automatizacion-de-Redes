@@ -1,0 +1,125 @@
+conf t
+!
+hostname R23
+!
+no ip domain-lookup
+service timestamps debug datetime msec
+service timestamps log datetime msec
+
+username ISMAEL privilege 15 secret ORTEGA
+
+username ISMA privilege 1 secret ISMA
+
+enable secret SECRETO
+
+aaa new-model
+aaa authentication login default local
+
+line con 0
+ login authentication default
+ logging synchronous
+ exec-timeout 30 0
+
+end
+wr mem
+========================================
+
+conf t
+!
+hostname SW4
+!
+no ip domain-lookup
+service timestamps debug datetime msec
+service timestamps log datetime msec
+
+username ISMAEL privilege 15 secret ORTEGA
+
+username ISMA privilege 1 secret ISMA
+
+enable secret SECRETO
+
+aaa new-model
+aaa authentication login default local
+
+line con 0
+ login authentication default
+ logging synchronous
+ exec-timeout 30 0
+
+end
+wr mem
+===========================================
+conf t
+!
+hostname S17
+!
+no ip domain-lookup
+service timestamps debug datetime msec
+service timestamps log datetime msec
+
+username ISMAEL privilege 15 secret ORTEGA
+
+username ISMA privilege 1 secret ISMA
+
+enable secret SECRETO
+
+aaa new-model
+aaa authentication login default local
+
+line con 0
+ login authentication default
+ logging synchronous
+ exec-timeout 30 0
+
+end
+wr mem
+===========================================
+conf t
+!
+hostname S15
+!
+no ip domain-lookup
+service timestamps debug datetime msec
+service timestamps log datetime msec
+
+username ISMAEL privilege 15 secret ORTEGA
+
+username ISMA privilege 1 secret ISMA
+
+enable secret SECRETO
+
+aaa new-model
+aaa authentication login default local
+
+line con 0
+ login authentication default
+ logging synchronous
+ exec-timeout 30 0
+
+end
+wr mem
+===========================================
+conf t
+!
+hostname R21
+!
+no ip domain-lookup
+service timestamps debug datetime msec
+service timestamps log datetime msec
+
+username ISMAEL privilege 15 secret ORTEGA
+
+username ISMA privilege 1 secret ISMA
+
+enable secret SECRETO
+
+aaa new-model
+aaa authentication login default local
+
+line con 0
+ login authentication default
+ logging synchronous
+ exec-timeout 30 0
+
+end
+wr mem

@@ -1,0 +1,8 @@
+Value INTERFACE (\S+)
+Value IP (\S+)
+Value STATUS (\S+)
+Value PROTOCOL (\S+)
+
+Start
+ ^Interface\s+IP-Address -> Next
+ ^${INTERFACE}\s+${IP}\s+\S+\s+\S+\s+${STATUS}\s+${PROTOCOL} -> Record
